@@ -7,7 +7,7 @@ from utils import clean_text
 
 
 def create_streamlit_app(llm, portfolio, clean_text):
-    st.title("🚀 AtlasAI")
+    st.title("🚀 SmartReach AI")
     url_input = st.text_input("Enter a URL:", value="https://jobs.nike.com/job/R-33460")
     submit_button = st.button("Submit")
 
@@ -29,7 +29,7 @@ def create_streamlit_app(llm, portfolio, clean_text):
 if __name__ == "__main__":
     chain = Chain()
     portfolio = Portfolio()
-    st.set_page_config(layout="wide", page_title="AtlasAI", page_icon="🚀")
+    st.set_page_config(layout="wide", page_title="SmartReach AI", page_icon="🚀")
     create_streamlit_app(chain, portfolio, clean_text)
 
 

@@ -1,8 +1,8 @@
-# 🚀 AtlasAI: Intelligent Cold Email Generator
+# 🚀 SmartReach AI: Intelligent Cold Email Generator
 
-**AtlasAI** is a cutting-edge tool designed to revolutionize recruitment outreach for services companies. Leveraging the power of **Groq**, **LangChain**, and **Streamlit**, this application automates the process of crafting hyper-personalized cold emails.
+**SmartReach AI** is a cutting-edge tool designed to revolutionize recruitment outreach for services companies. Leveraging the power of **Groq**, **LangChain**, and **Streamlit**, this application automates the process of crafting hyper-personalized cold emails.
 
-Simply input the URL of a company's careers page, and AtlasAI extracts job listings, analyzes requirements, and matches them with your relevant portfolio links sourced from a vector database. The result? Tailored, high-impact emails that get replies.
+Simply input the URL of a company's careers page, and SmartReach AI extracts job listings, analyzes requirements, and matches them with your relevant portfolio links sourced from a vector database. The result? Tailored, high-impact emails that get replies.
 
 ![App Screenshot](imgs/img.png)
 
